@@ -1,0 +1,307 @@
+{
+  "title": "포커로 배우는 +EV 의사결정",
+  "author": "",
+  "scenes": [
+    {
+      "id": 1,
+      "type": "intro",
+      "title": "포커로 배우는 +EV 의사결정",
+      "subtitle": "결과가 아닌, 과정의 질을 높이는 법",
+      "narration": "안녕하세요, 오늘은 포커를 통해 플러스 이브이 의사결정에 대해 이야기해보겠습니다.",
+      "keywords": [],
+      "visual": "none",
+      "transition": "fadeIn",
+      "backgroundColor": "#0f172a",
+      "accentColor": "#3b82f6"
+    },
+    {
+      "id": 2,
+      "type": "content",
+      "title": "세 거물의 저녁 식사",
+      "narration": "머스크, 잡스, 게이츠가 저녁을 먹고 신용카드 뽑기로 계산 내기를 합니다. 이때 머스크가 잡스에게 말합니다. 잡스, 당신 카드가 뽑히면 내가 대신 낼게. 결과적으로 게이츠의 카드가 뽑혀 게이츠가 밥값을 냈습니다.",
+      "keywords": ["머스크", "잡스", "게이츠"],
+      "visual": "profile-cards",
+      "visualData": {
+        "profiles": [
+          {"name": "일론 머스크", "role": "호의 제공자", "color": "#3b82f6", "image": "images/musk.png"},
+          {"name": "스티브 잡스", "role": "수혜자", "color": "#60a5fa", "image": "images/jobs.png"},
+          {"name": "빌 게이츠", "role": "밥값 결제", "color": "#818cf8", "image": "images/gates.png"}
+        ]
+      },
+      "transition": "slideUp",
+      "backgroundColor": "#1a1a2e",
+      "accentColor": "#60a5fa"
+    },
+    {
+      "id": 3,
+      "type": "content",
+      "title": "잡스가 고마워해야 할 사람은?",
+      "narration": "여기서 문제를 하나 내보겠습니다. 잡스가 고마워해야 할 사람은 누구일까요? 자신이 먹은 밥값을 낸 게이츠일까요? 아니면 카드를 뽑기 전에 호의를 베푼 머스크일까요?",
+      "keywords": ["게이츠", "머스크"],
+      "visual": "question",
+      "visualData": {
+        "question": "잡스가 고마워해야 할 사람은?",
+        "options": ["빌 게이츠 — 결과적으로 밥값을 냄", "일론 머스크 — 사전에 호의를 베풂"]
+      },
+      "transition": "scaleIn",
+      "backgroundColor": "#0d1b2a",
+      "accentColor": "#818cf8"
+    },
+    {
+      "id": 4,
+      "type": "content",
+      "title": "정답은 머스크",
+      "narration": "정답은 머스크입니다. 잡스가 공짜 밥을 먹은 결과는 게이츠 덕분이지만, 잡스의 손실 위험을 없애주어 의사결정의 기댓값을 높여준 사람은 머스크이기 때문입니다.",
+      "keywords": ["손실 위험 제거", "기댓값 상승"],
+      "visual": "highlight",
+      "visualData": {
+        "text": "정답은 머스크",
+        "subtext": "손실 위험 제거 → 기댓값(EV) 상승"
+      },
+      "transition": "slideLeft",
+      "backgroundColor": "#1e1e30",
+      "accentColor": "#a78bfa"
+    },
+    {
+      "id": 5,
+      "type": "content",
+      "title": "나쁜 결정, 좋은 결과?",
+      "narration": "우리는 종종 나쁜 결정을 하고도 좋은 결과를 얻으면 본인이 잘했다고 착각합니다. 예를 들어, 실수로 엉뚱한 버스 정류장에 내렸는데 거기서 천만 원을 주웠다고 가정해 봅시다. 기분은 좋겠지만, 앞으로도 매번 아무 데나 내려야지라고 결심하는 사람은 없을 거라 생각합니다.",
+      "keywords": ["나쁜 결정", "좋은 결과", "착각"],
+      "visual": "before-after",
+      "visualData": {
+        "before": {"label": "나쁜 결정", "description": "엉뚱한 정류장 하차"},
+        "after": {"label": "좋은 결과", "description": "천만 원 발견"},
+        "arrow": "≠",
+        "message": "좋은 결과 ≠ 좋은 결정"
+      },
+      "transition": "slideRight",
+      "backgroundColor": "#0f172a",
+      "accentColor": "#34d399"
+    },
+    {
+      "id": 6,
+      "type": "content",
+      "title": "기댓값, EV란?",
+      "narration": "여기서 도출된 의사결정의 가장 중요한 개념이 바로 익스펙티드 밸류, 이브이, 즉 기댓값입니다. 좋은 의사결정을 해도 운이 나빠 결과가 안 좋을 수 있습니다. 반대로 형편없는 결정을 해도 운 좋게 크게 이길 때가 있죠.",
+      "keywords": ["Expected Value", "기댓값", "운"],
+      "visual": "definition",
+      "visualData": {
+        "term": "EV (Expected Value)",
+        "definition": "의사결정의 기대되는 평균 결과값",
+        "subtext": "좋은 결정 ≠ 항상 좋은 결과"
+      },
+      "transition": "slideUp",
+      "backgroundColor": "#0f172a",
+      "accentColor": "#3b82f6"
+    },
+    {
+      "id": 7,
+      "type": "content",
+      "title": "큰 수의 법칙",
+      "narration": "하지만 이 과정을 천 번, 아니 만 번 반복하면 어떻게 될까요? 모든 무작위성은 결국 기댓값으로 수렴합니다. 이를 큰 수의 법칙이라고 합니다. 의사결정의 옳고 그름을 따질 때, 기준이 되는 이브이는 큰 수의 법칙을 기반으로 평가해야 합니다.",
+      "keywords": ["큰 수의 법칙", "수렴"],
+      "visual": "chart-line",
+      "visualData": {
+        "points": [
+          {"x": "일 회", "y": 150},
+          {"x": "십 회", "y": 70},
+          {"x": "백 회", "y": 120},
+          {"x": "천 회", "y": 95},
+          {"x": "오천 회", "y": 103},
+          {"x": "만 회", "y": 100}
+        ],
+        "xLabel": "반복 횟수",
+        "yLabel": "평균 결과",
+        "targetLine": 100,
+        "targetLabel": "EV (기댓값)"
+      },
+      "transition": "slideLeft",
+      "backgroundColor": "#1a1a2e",
+      "accentColor": "#60a5fa"
+    },
+    {
+      "id": 8,
+      "type": "content",
+      "title": "+EV 의사결정의 힘",
+      "narration": "포커를 배우고 나면 이러한 이브이 기반의 의사결정 연습을 통해 무엇이 옳은 결정인지 쉽게 알 수 있는 역량을 키울 수 있습니다. 단기적인 결과에 일희일비하지 않고, 오직 플러스 이브이 의사결정을 쌓아 나가는 것만이 장기적인 성과를 만듭니다. 감정에 흔들리지 않고 마이너스 의사결정을 피하는 것, 그것이 포커와 인생에서 의사결정의 핵심입니다.",
+      "keywords": ["+EV", "장기 성과", "감정 통제"],
+      "visual": "highlight",
+      "visualData": {
+        "text": "+EV 의사결정",
+        "subtext": "장기적 성과를 만드는 유일한 방법"
+      },
+      "transition": "scaleIn",
+      "backgroundColor": "#0d1b2a",
+      "accentColor": "#818cf8"
+    },
+    {
+      "id": 9,
+      "type": "content",
+      "title": "인생은 의사결정의 연속",
+      "narration": "우리는 살면서 무수히 많은 의사결정을 합니다. 어떤 전공을 선택하는가, 어떤 직장을 선택하는가, 어느 동네로 이사가는가에 따라 우리의 인생은 백팔십 도 바뀌기 마련입니다. 의사결정을 잘하는 것은 정말 중요하지만 이를 배우기가 어렵습니다. 저는 이 채널에서 포커를 통해 의사결정 능력을 향상시키는 방법을 소개하고자 합니다.",
+      "keywords": ["전공", "직장", "이사", "의사결정"],
+      "visual": "icon-grid",
+      "visualData": {
+        "items": [
+          {"icon": "🎓", "label": "전공 선택"},
+          {"icon": "💼", "label": "직장 선택"},
+          {"icon": "🏠", "label": "이사 결정"},
+          {"icon": "🃏", "label": "포커로 훈련"}
+        ]
+      },
+      "transition": "slideUp",
+      "backgroundColor": "#1e1e30",
+      "accentColor": "#a78bfa"
+    },
+    {
+      "id": 10,
+      "type": "content",
+      "title": "포커의 힘 ① 터프한 의사결정",
+      "narration": "포커가 의사결정 능력 향상에 도움이 되는 이유는 여러 가지가 있습니다. 첫째, 포커를 플레이하면 터프한 의사결정을 자주 접할 수 있습니다. 불완전한 정보를 구조화하여 최대의 성과를 내기 위한 결정을 매 순간 강요받고, 심리적 장치를 제거해나가며 의사결정의 책임을 온전히 감수하는 경험을 하게 됩니다.",
+      "keywords": ["불완전한 정보", "심리 통제", "책임"],
+      "visual": "feature-cards",
+      "visualData": {
+        "features": [
+          {"title": "불완전한 정보", "description": "제한된 정보로 최적 판단"},
+          {"title": "심리 통제", "description": "감정을 배제한 이성적 결정"},
+          {"title": "책임 감수", "description": "결정의 결과를 온전히 수용"}
+        ]
+      },
+      "transition": "slideRight",
+      "backgroundColor": "#0f172a",
+      "accentColor": "#34d399"
+    },
+    {
+      "id": 11,
+      "type": "content",
+      "title": "포커의 힘 ② 셀프 매니지먼트",
+      "narration": "둘째, 셀프 매니지먼트를 배울 수 있습니다. 장기간 포커에서 살아남기 위해서는 체력, 집중력, 배움의 자세, 인간관계 등 모든 면에서 스스로를 잘 관리해야 합니다. 이러한 주변적인 요소 중 한 축이 무너지면 반드시 어떤 식으로든 결과에도 영향을 주게 됩니다.",
+      "keywords": ["체력", "집중력", "배움", "인간관계"],
+      "visual": "checklist",
+      "visualData": {
+        "items": ["체력 관리", "집중력 유지", "배움의 자세", "인간관계 관리"]
+      },
+      "transition": "slideLeft",
+      "backgroundColor": "#0f172a",
+      "accentColor": "#3b82f6"
+    },
+    {
+      "id": 12,
+      "type": "content",
+      "title": "포커의 힘 ③ 정신건강",
+      "narration": "셋째, 정신건강에 큰 도움이 됩니다. 인생은 매 순간 올바른 의사결정을 쌓아가는 과정이지, 한두 번의 결과로 평가받는 것이 아닙니다. 좋은 결정을 하였어도 낮은 확률의 좋지 않은 결과가 나올 수 있다는 것을 인정하고 받아들이면, 과정을 즐기고 주변 사람들과 비교하지 않는 삶을 살 수 있게 됩니다.",
+      "keywords": ["과정", "비교하지 않는 삶"],
+      "visual": "quote",
+      "visualData": {
+        "quote": "과정을 즐기고, 주변 사람들과 비교하지 않는 삶",
+        "source": "포커가 가르치는 정신건강"
+      },
+      "transition": "slideUp",
+      "backgroundColor": "#1a1a2e",
+      "accentColor": "#60a5fa"
+    },
+    {
+      "id": 13,
+      "type": "content",
+      "title": "GTO — 게임 이론 최적화",
+      "narration": "다시 이브이의 개념으로 돌아가서, 무엇이 플러스 이브이인지 어떻게 알 수 있을까요? 포커에는 지티오, 게임 이론 최적화라는 것이 있습니다. 지티오는 수학적으로 특정 상황에서 의사결정의 이브이 값을 수치로 제시합니다. 이를 통해 각각의 결정이 이득인지 손해인지 냉정하게 판단할 수 있고, 앞으로 다양한 케이스를 통해 이브이를 도출하는 연습을 함께 해보겠습니다.",
+      "keywords": ["GTO", "수학적 최적화", "EV 수치화"],
+      "visual": "definition",
+      "visualData": {
+        "term": "GTO (Game Theory Optimal)",
+        "definition": "수학적으로 최적의 의사결정 EV를 수치화",
+        "subtext": "+EV인지 -EV인지 냉정하게 판단"
+      },
+      "transition": "scaleIn",
+      "backgroundColor": "#0d1b2a",
+      "accentColor": "#818cf8"
+    },
+    {
+      "id": 14,
+      "type": "content",
+      "title": "GTO의 한계와 익스플로잇",
+      "narration": "물론 지티오가 만능은 아닙니다. 멀티웨이나 쓰리벳 콜드콜 같은 특수한 상황에서는 값을 계산해낼 수 없고, 상대가 균형에서 크게 벗어날 때 약점이 드러납니다. 세상을 살다 보면 무모했던 의사결정이 의지와 운이 결합되어 엄청난 결과를 내놓기도 합니다. 포커에서는 이러한 관점을 익스플로잇이라는 개념을 통해 의사결정의 질을 향상시키는 경험을 해볼 수 있습니다.",
+      "keywords": ["GTO 한계", "Exploit"],
+      "visual": "pros-cons",
+      "visualData": {
+        "pros": [
+          {"text": "수학적 최적화"},
+          {"text": "EV 수치 제공"},
+          {"text": "객관적 판단 기준"}
+        ],
+        "cons": [
+          {"text": "멀티웨이 상황 미지원"},
+          {"text": "균형 이탈 상대에 약함"},
+          {"text": "Exploit으로 보완 필요"}
+        ]
+      },
+      "transition": "slideRight",
+      "backgroundColor": "#1e1e30",
+      "accentColor": "#a78bfa"
+    },
+    {
+      "id": 15,
+      "type": "content",
+      "title": "발표자 소개",
+      "narration": "마지막으로 저에 대한 소개를 하겠습니다. 저는 서울대 공대를 졸업 후 십 년간의 직장생활을 거쳐 게임회사를 창업해 아이피오를 하였습니다. 이후 최고의사결정자로서 다양한 규모와 업종의 기업에 투자와 엠앤에이를 결정하였고, 십여 개의 스타트업을 직접 창업하였습니다.",
+      "keywords": ["서울대 공대", "창업", "IPO", "M&A"],
+      "visual": "timeline",
+      "visualData": {
+        "events": [
+          {"label": "서울대 공대 졸업", "description": "공학 기반"},
+          {"label": "직장생활 10년", "description": "실무 경험"},
+          {"label": "게임회사 창업·IPO", "description": "기업가 도전"},
+          {"label": "투자·M&A·스타트업 10여개", "description": "최고의사결정자"}
+        ]
+      },
+      "transition": "slideUp",
+      "backgroundColor": "#0f172a",
+      "accentColor": "#34d399"
+    },
+    {
+      "id": 16,
+      "type": "content",
+      "title": "포커 토너먼트 여정",
+      "narration": "저는 이천이십삼 년부터 본격적으로 포커 토너먼트를 시작하였습니다. 이천이십사 년부터 더블유에스오피, 이피티, 에이피티, 에이피엘 등 여러 세계 무대에 참여하며 경험과 실력을 쌓았습니다. 그리고 마침내 이천이십오 년, 더블유에스오피 메인이벤트에서 파이널 테이블 진출이라는 성과를 거두었습니다.",
+      "keywords": ["WSOP", "파이널 테이블"],
+      "visual": "ranking",
+      "visualData": {
+        "items": [
+          {"rank": 1, "label": "WSOP 메인이벤트 파이널 테이블", "year": "2025", "color": "#fbbf24"},
+          {"rank": 2, "label": "WSOP · EPT · APT · APL 참가", "year": "2024", "color": "#60a5fa"},
+          {"rank": 3, "label": "포커 토너먼트 시작", "year": "2023", "color": "#818cf8"}
+        ]
+      },
+      "transition": "slideLeft",
+      "backgroundColor": "#0f172a",
+      "accentColor": "#3b82f6"
+    },
+    {
+      "id": 17,
+      "type": "content",
+      "title": "함께 성장합시다",
+      "narration": "저는 포커 플레이를 통해 얻은 다양한 케이스를 공유하며, 여러분이 비즈니스와 삶 전반에서 더 좋은 의사결정을 내릴 수 있도록 돕고 싶습니다. 포커 실력이 향상된다는 것은, 곧 더 만족스러운 인생을 살 능력을 갖추는 것과 같습니다.",
+      "keywords": ["의사결정", "포커", "인생"],
+      "visual": "highlight",
+      "visualData": {
+        "text": "포커 실력 향상 = 인생 의사결정 향상",
+        "subtext": "더 만족스러운 인생을 살 능력"
+      },
+      "transition": "scaleIn",
+      "backgroundColor": "#1a1a2e",
+      "accentColor": "#60a5fa"
+    },
+    {
+      "id": 99,
+      "type": "outro",
+      "title": "감사합니다",
+      "narration": "구독과 좋아요는 사랑입니다. 감사합니다.",
+      "keywords": [],
+      "visual": "none",
+      "transition": "fadeIn",
+      "backgroundColor": "#0f172a",
+      "accentColor": "#3b82f6"
+    }
+  ]
+}

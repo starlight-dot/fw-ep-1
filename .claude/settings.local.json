@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ffmpeg:*)",
+      "Bash(python -c \"\nimport os, subprocess\nfonts = []\nif os.name == ''nt'':\n    try:\n        r = subprocess.run\\([''reg'', ''query'', r''HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows NT\\\\CurrentVersion\\\\Fonts''],\n                          capture_output=True, text=True, encoding=''utf-8'', errors=''replace''\\)\n        for line in r.stdout.split\\(''\\\\n''\\):\n            if any\\(k in line.lower\\(\\) for k in [''malgun'', ''gulim'', ''noto sans kr'', ''pretendard'']\\):\n                fonts.append\\(line.strip\\(\\)\\)\n    except: pass\nelse:\n    try:\n        r = subprocess.run\\([''fc-list'', '':lang=ko''], capture_output=True, text=True, timeout=10\\)\n        fonts = [l.strip\\(\\) for l in r.stdout.split\\(''\\\\n''\\) if l.strip\\(\\)][:5]\n    except: pass\nprint\\(''폰트:'', fonts[:3] if fonts else ''sans-serif 사용''\\)\n\")",
+      "Bash(python -c:*)",
+      "Bash(python tts_setup.py:*)",
+      "Bash(npx create-video:*)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(set:*)",
+      "Bash(npx skills add:*)",
+      "Bash(python -m pip install:*)",
+      "Bash(python:*)",
+      "Bash(npx remotion studio:*)",
+      "Bash(git init:*)",
+      "Bash(git branch:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
